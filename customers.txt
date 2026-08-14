@@ -1,0 +1,15 @@
+1
+customer1
+street 22
+12345678
+customer123
+2
+customer1
+adresse
+123456
+customer123
+3
+customer3
+adress
+12355
+customer123
